@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mahak Jain — Marketing &amp; CRM</title>
+<meta name="description" content="Mahak Jain — marketing professional with hands-on CRM, campaign planning and event marketing experience at Phoenix Palladium Ahmedabad (The Phoenix Mills). Open to marketing, brand and founder's office roles.">
+<meta property="og:title" content="Mahak Jain — Marketing & CRM execution">
+<meta property="og:description" content="CRM, campaign calendars and event marketing for premium retail. Case studies, campaign videos and resume.">
+<meta property="og:image" content="assets/img/psl-campaign-film.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/*
+VOICE: calm, exact, executive. Evidence first; no adjectives doing the work.
+IDEA: the page behaves like her own campaign send-calendar and delivery report: dated, segmented, ticked.
+PICTURE: hero = her real June 2026 Phoenix Shopping League send plan, rendered as a calendar with read-receipt ticks.
+COLOUR and TYPE: deep navy ink on warm white, one read-receipt blue accent; Newsreader display + Public Sans text.
+LAYOUT: sticky nav, hero (claim + calendar), 30-second facts, then the hiring story section by section; navy band for the showreel.
+*/
+:root{color-scheme:light dark;
+--bg:light-dark(#F8F7F4,#0C1626);--paper:light-dark(#FFFFFF,#122036);--ink:light-dark(#14213A,#E8ECF2);
+--muted:light-dark(#5A6170,#A2ACBC);--rule:light-dark(#E1DED7,#26354D);--tick:light-dark(#1A6BAE,#62B7EE);
+--wash:light-dark(#E9F2F9,#17304A);--navy:light-dark(#14213A,#08101D);--soft:light-dark(#F1EFEA,#16243A);
+--serif:"Newsreader",Georgia,"Times New Roman",serif;--sans:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.08;margin:0;text-wrap:balance;letter-spacing:-.01em}
+h2{font-size:clamp(30px,3.6vw,44px)}
+h3{font-size:22px;line-height:1.2}
+p{margin:0 0 1em}
+.wrap{max-width:1200px;margin:0 auto;padding:0 max(5vw,18px)}
+.band{padding:clamp(56px,8vw,104px) 0}
+.lede{font-size:18px;color:var(--muted);max-width:62ch}
+.small{font-size:14px;color:var(--muted)}
+.sec-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:32px;align-items:end;margin-bottom:44px}
+.sec-head p{margin:0;color:var(--muted)}
+:focus-visible{outline:3px solid var(--tick);outline-offset:3px;border-radius:4px}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--rule)}
+.nav .wrap{display:flex;align-items:center;gap:20px;min-height:64px}
+.brand{font-family:var(--serif);font-size:21px;font-weight:600;text-decoration:none;margin-right:auto}
+.nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0}
+.nav ul a{display:block;padding:10px 12px;text-decoration:none;font-size:15px;color:var(--muted);border-radius:6px}
+.nav ul a:hover,.nav ul a.on{color:var(--ink);background:var(--soft)}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:8px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);font:600 15px/1 var(--sans);text-decoration:none;cursor:pointer;white-space:nowrap}
+.btn:hover{background:color-mix(in srgb,var(--ink) 86%,var(--tick))}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.ghost:hover{background:var(--soft)}
+.btn.link{border-color:transparent;background:transparent;color:var(--ink);padding:0 6px;text-decoration:underline;text-underline-offset:4px}
+.nav .btn{min-height:40px;padding:0 14px;font-size:14px}
+.menu{display:none}
+
+/* hero */
+.hero{padding:clamp(40px,6vw,84px) 0 clamp(40px,5vw,64px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center}
+.who{display:flex;align-items:center;gap:16px;margin-bottom:28px}
+.who img{width:76px;height:76px;object-fit:cover;object-position:50% 18%;border-radius:50%;border:3px solid var(--paper);box-shadow:0 0 0 1px var(--rule)}
+.who b{display:block;font:600 22px/1.2 var(--serif)}
+.who span{font-size:15px;color:var(--muted)}
+.hero h1{font-size:clamp(36px,4.6vw,56px);line-height:1.04;margin-bottom:22px}
+.hero .lede{margin-bottom:30px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.open{margin-top:30px;padding-top:22px;border-top:1px solid var(--rule);font-size:15px;color:var(--muted)}
+.open strong{color:var(--ink);font-weight:600}
+
+/* calendar card (hero picture) */
+.cal{background:var(--paper);border:1px solid var(--rule);border-radius:14px;padding:22px;box-shadow:0 24px 60px -32px rgba(20,33,58,.35)}
+.cal-top{display:flex;justify-content:space-between;gap:12px;align-items:baseline;margin-bottom:14px}
+.cal-top b{font:600 20px/1.2 var(--serif)}
+.cal-top span{font-size:13px;color:var(--muted);text-align:right}
+.grid7{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px}
+.grid7 .dow{font-size:12px;color:var(--muted);text-align:center;padding-bottom:2px}
+.day{min-height:58px;border-radius:7px;background:var(--soft);padding:5px 6px;font-size:12px;color:var(--muted);display:flex;flex-direction:column;justify-content:space-between}
+.day.blank{background:transparent}
+.day i{font-style:normal}
+.pill{border-radius:5px;padding:3px 5px;font-weight:600;font-size:12px;line-height:1.15;color:#fff;background:#14213A}
+:root[data-theme=dark] .pill.psl,.pill.psl{background:light-dark(#14213A,#2B4A78)}
+.pill.ww{background:var(--wash);color:var(--tick)}
+.pill small{display:block;font-weight:500;font-size:10.5px;opacity:.85;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cal-foot{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;margin-top:14px;font-size:13px;color:var(--muted)}
+.key{display:inline-flex;align-items:center;gap:6px}
+.key::before{content:"";width:11px;height:11px;border-radius:3px;background:var(--k)}
+.key.ww::before{box-shadow:inset 0 0 0 1px var(--tick)}
+.ticks{display:inline-flex;align-items:center;gap:6px;color:var(--tick);font-weight:600}
+@media (prefers-reduced-motion:no-preference){.pill{animation:pop .45s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--n)*70ms + 250ms)}@keyframes pop{from{opacity:0;transform:translateY(6px)}}}
+
+
+/* hero video wall */
+.wall{margin:0}
+.wall-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding-bottom:48px}
+.tile{position:relative;aspect-ratio:9/14;border-radius:12px;overflow:hidden;border:0;padding:0;cursor:pointer;background:#08101D;color:#fff;text-align:left;font:inherit;box-shadow:0 18px 40px -24px rgba(20,33,58,.55)}
+.tile:nth-child(3n+2){transform:translateY(48px)}
+.tile img,.tile video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.tile video{opacity:0;transition:opacity .3s}.tile.live video{opacity:1}
+.tile .cap{position:absolute;left:0;right:0;bottom:0;padding:40px 12px 12px;background:linear-gradient(transparent,rgba(8,16,29,.88))}
+.tile .cap b{display:block;font:600 16px/1.2 var(--serif)}
+.tile .cap small{display:block;font-size:12.5px;color:#C9D2DF;margin-top:3px}
+.tile .pl{position:absolute;top:10px;right:10px;width:32px;height:32px}
+.tile .tm{position:absolute;top:14px;left:10px;font-size:12px;font-weight:600;background:rgba(8,16,29,.7);padding:3px 8px;border-radius:999px}
+.wall-cap{font-size:14px;color:var(--muted);margin-top:8px}
+.wall-cap a{color:var(--tick)}
+@media (prefers-reduced-motion:no-preference){.tile{animation:fadein .6s ease both;animation-delay:calc(var(--n)*90ms + 150ms)}@keyframes fadein{from{opacity:0}}}
+@media (max-width:640px){.wall-grid{gap:8px;padding-bottom:30px}.tile:nth-child(3n+2){transform:translateY(30px)}.tile .cap{padding:28px 8px 8px}.tile .cap b{font-size:13px}.tile .cap small,.tile .tm{display:none}.tile .pl{width:26px;height:26px;top:8px;right:8px}}
+/* facts */
+.facts{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);background:var(--paper)}
+.facts .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.fact{padding:26px 24px 26px 0}
+.fact+.fact{padding-left:24px;border-left:1px solid var(--rule)}
+.fact b{display:block;font:600 clamp(30px,3vw,40px)/1 var(--serif);margin-bottom:8px}
+.fact span{font-size:14.5px;color:var(--muted);display:block}
+
+/* overview */
+.ov{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(32px,5vw,72px)}
+.ov .body p{font-size:18px;max-width:60ch}
+.side{display:grid;gap:22px;align-content:start}
+.side section{background:var(--paper);border:1px solid var(--rule);border-radius:12px;padding:20px 22px}
+.side h3{font-size:18px;margin-bottom:10px}
+.side ul{margin:0;padding-left:18px}
+.side li{margin:3px 0}
+.edu{list-style:none;padding:0!important}
+.edu li{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-bottom:1px solid var(--rule)}
+.edu li:last-child{border:0}
+.edu span{color:var(--muted);white-space:nowrap;font-size:14px}
+
+/* expertise */
+.exp-list{border-top:1px solid var(--ink)}
+.exp-row{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.4fr) minmax(0,1.1fr);gap:28px;padding:24px 0;border-bottom:1px solid var(--rule)}
+.exp-row h3{font-size:21px}
+.exp-row p{margin:0}
+.exp-row .val{color:var(--muted);font-size:15px;padding-left:16px;border-left:2px solid var(--tick)}
+
+/* experience */
+.alt{background:var(--soft)}
+.job{display:grid;grid-template-columns:200px minmax(0,1fr);gap:36px;padding:34px 0;border-top:1px solid var(--rule)}
+.job:first-of-type{border-top:1px solid var(--ink)}
+.when{font-size:15px;color:var(--muted)}
+.when b{display:block;color:var(--ink);font-weight:600;margin-bottom:2px}
+.job h3{font-size:26px;margin-bottom:4px}
+.job .role{color:var(--muted);margin-bottom:18px}
+.areas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 32px}
+.areas h4{margin:0 0 4px;font-size:15.5px}
+.areas p{margin:0;font-size:15.5px;color:var(--muted)}
+
+/* projects */
+.legend{display:flex;flex-wrap:wrap;gap:10px 16px;margin:-20px 0 32px;font-size:14px;color:var(--muted)}
+.tag{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;padding:4px 9px;border-radius:999px;border:1px solid var(--rule);background:var(--paper);color:var(--ink);white-space:nowrap}
+.tag::before{flex:none;content:"";width:8px;height:8px;border-radius:50%;background:var(--c)}
+.t-ind{--c:#1A6BAE}.t-team{--c:#3F8F6B}.t-coord{--c:#8A5CB8}.t-sup{--c:#9AA1AC}
+.cases{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px}
+.case{grid-column:span 2;background:var(--paper);border:1px solid var(--rule);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.case.wide{grid-column:span 3}
+.case .media{aspect-ratio:16/9;overflow:hidden;background:var(--navy);display:flex}
+.case .media img{flex:1;width:0;height:100%;object-fit:cover;object-position:50% 30%}
+.case .in{padding:22px 22px 20px;display:flex;flex-direction:column;flex:1}
+.case .org{font-size:14px;color:var(--muted);margin-bottom:6px}
+.case h3{margin-bottom:10px}
+.case p{font-size:15.5px;color:var(--muted)}
+.case .tags{display:flex;flex-wrap:wrap;gap:6px;margin:auto 0 16px}
+.case .btn{align-self:flex-start}
+.case.wide .glyph{aspect-ratio:auto;height:170px}
+.glyph{aspect-ratio:16/9;background:var(--wash);display:grid;place-items:center;padding:20px}
+.glyph .g{display:grid;grid-template-columns:repeat(10,14px);gap:5px}
+.glyph .g i{width:14px;height:14px;border-radius:3px;background:var(--c,#C9D3DE)}
+.glyph .big{font:600 64px/1 var(--serif);color:var(--tick);text-align:center}
+.glyph .big small{display:block;font:500 14px/1.4 var(--sans);color:var(--muted);margin-top:8px}
+
+/* showreel */
+.reel{background:var(--navy);color:#EEF1F6}
+.reel .sec-head p,.reel .small{color:#AEB8C8}
+.vids{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.vid{background:none;border:0;padding:0;color:inherit;text-align:left;cursor:pointer;font:inherit}
+.vid .pv{position:relative;aspect-ratio:9/12;border-radius:12px;overflow:hidden;background:#000}
+.vid .pv img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;transition:transform .4s}
+.vid:hover .pv img{transform:scale(1.03)}
+.vid .play{position:absolute;left:16px;bottom:16px;display:flex;align-items:center;gap:8px;background:rgba(8,16,29,.78);padding:8px 12px 8px 9px;border-radius:999px;font-size:14px;font-weight:600}
+.vid .play svg{width:22px;height:22px}
+.vid h3{font-size:20px;margin:14px 0 4px;color:#fff}
+.vid .ev{font-size:14px;color:#AEB8C8}
+.vid .mine{font-size:14.5px;margin-top:8px;color:#D9E0EA}
+.vid .mine b{color:#8CCBF3;font-weight:600}
+.note{margin-top:34px;padding:16px 18px;border:1px solid #2A3A55;border-radius:10px;font-size:14.5px;color:#AEB8C8;max-width:860px}
+
+/* value */
+.vals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:1px solid var(--ink)}
+.v{padding:28px 28px 30px 0;border-bottom:1px solid var(--rule)}
+.v:not(:nth-child(3n+1)){padding-left:28px;border-left:1px solid var(--rule)}
+.v h3{font-size:22px;margin-bottom:10px}
+.v p{color:var(--muted);font-size:15.5px;margin-bottom:12px}
+.v .proof{font-size:14px;color:var(--ink);display:flex;gap:8px}
+.v .proof svg{flex:none;width:18px;height:18px;color:var(--tick);margin-top:2px}
+
+/* tools */
+.tools{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.tool{background:var(--paper);border:1px solid var(--rule);border-radius:12px;padding:20px}
+.tool h3{font-size:18px;margin-bottom:12px}
+.tool ul{list-style:none;margin:0;padding:0}
+.tool li{padding:7px 0;border-top:1px solid var(--rule);font-size:15px}
+.tool li span{display:block;color:var(--muted);font-size:13.5px}
+.certs{margin-top:36px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.cert{border-top:2px solid var(--ink);padding-top:12px;font-size:14.5px}
+.cert span{display:block;color:var(--muted);font-size:13.5px}
+
+/* approach */
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;counter-reset:s}
+.steps li{counter-increment:s;padding-top:18px;border-top:2px solid var(--ink)}
+.steps li::before{content:counter(s);font:600 15px/1 var(--sans);color:var(--tick);display:block;margin-bottom:10px}
+.steps b{display:block;font:600 19px/1.25 var(--serif);margin-bottom:6px}
+.steps span{font-size:15px;color:var(--muted)}
+
+/* resume + contact */
+.res{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px;align-items:center;background:var(--paper);border:1px solid var(--rule);border-radius:14px;padding:clamp(22px,3vw,36px)}
+.res p{margin:6px 0 0;color:var(--muted)}
+.contact{background:var(--navy);color:#EEF1F6}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:start}
+.contact h2{font-size:clamp(34px,4.4vw,54px);color:#fff;margin-bottom:18px}
+.contact .lede{color:#B9C3D2}
+.chan{list-style:none;margin:0;padding:0;border-top:1px solid #2A3A55}
+.chan li{display:grid;grid-template-columns:96px minmax(0,1fr) auto;gap:12px;align-items:center;padding:16px 0;border-bottom:1px solid #2A3A55}
+.chan .k{font-size:14px;color:#9FAABB}
+.chan a{color:#fff;text-decoration:none;font-weight:500;overflow-wrap:anywhere}
+.chan a:hover{text-decoration:underline}
+.copy{background:transparent;border:1px solid #3A4B66;color:#DDE4EE;border-radius:6px;min-height:36px;padding:0 12px;font:500 13px var(--sans);cursor:pointer}
+.contact .btn{background:#fff;color:#14213A;border-color:#fff}
+.contact .btn.ghost{background:transparent;color:#fff;border-color:#5A6A84}
+footer{background:var(--navy);color:#8693A8;font-size:13.5px;border-top:1px solid #1F2C44}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;padding-top:22px;padding-bottom:22px}
+
+/* dialogs */
+dialog{border:0;padding:0;background:transparent;max-width:none;max-height:none;width:100%;height:100%;color:var(--ink)}
+dialog::backdrop{background:rgba(8,14,26,.72)}
+.sheet{background:var(--bg);width:min(980px,100% - 24px);margin:4vh auto;border-radius:16px;max-height:92vh;overflow:auto;position:relative}
+.sheet-head{position:sticky;top:0;background:var(--bg);display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 22px;border-bottom:1px solid var(--rule);z-index:2}
+.sheet-head span{font-size:14px;color:var(--muted)}
+.x{width:44px;height:44px;border-radius:8px;border:1px solid var(--rule);background:var(--paper);color:var(--ink);cursor:pointer;font-size:22px;line-height:1}
+.cs{padding:28px clamp(20px,4vw,44px) 44px}
+.cs h2{margin-bottom:12px}
+.cs .tags{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0 26px}
+.cs dl{display:grid;grid-template-columns:170px minmax(0,1fr);margin:0;border-top:1px solid var(--rule)}
+.cs dt,.cs dd{padding:14px 0;border-bottom:1px solid var(--rule);margin:0}
+.cs dt{font-weight:600;font-size:15px;padding-right:16px}
+.cs dd ul{margin:0;padding-left:18px}.cs dd li{margin:3px 0}
+.cs h3{margin:34px 0 14px}
+.own{display:grid;gap:8px;margin:0;padding:0;list-style:none}
+.own li .tag{justify-self:start}
+.own li{display:grid;grid-template-columns:170px minmax(0,1fr);gap:12px;align-items:start;font-size:15.5px}
+.inline-vids{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px}
+.inline-vids figure{margin:0}
+.inline-vids video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:10px;background:#000}
+.inline-vids figcaption{font-size:14px;color:var(--muted);margin-top:6px}
+.journey{list-style:none;margin:0;padding:0;border-left:2px solid var(--rule);margin-left:6px}
+.journey li{position:relative;padding:0 0 18px 24px}
+.journey li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--paper);border:2px solid var(--tick)}
+.journey li.launch::before{background:var(--tick)}
+.journey b{font-size:15px}.journey em{display:block;color:var(--muted);font-size:15px;font-style:normal;margin-top:2px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:9px 10px 9px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-size:13.5px;color:var(--muted);font-weight:600}
+td.n,th.n{text-align:right;white-space:nowrap}
+.bars{display:grid;gap:8px}
+.bar{display:grid;grid-template-columns:150px minmax(0,1fr) 44px;gap:10px;align-items:center;font-size:14.5px}
+.bar i{display:block;height:12px;border-radius:3px;background:var(--c)}
+.bar span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.mcal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.mcal .day{min-height:40px}
+.dot{width:100%;height:8px;border-radius:2px;background:var(--c)}
+.cols2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.vplayer .sheet{width:min(460px,100% - 24px);background:#000}
+.vplayer .sheet-head{background:#0B1322;border-color:#1F2C44;color:#fff}
+.vplayer .sheet-head span{color:#AEB8C8}
+.vplayer video{width:100%;max-height:calc(92vh - 74px);background:#000}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:8px;font-size:14.5px;z-index:90;display:none;max-width:calc(100% - 32px)}
+
+@media (max-width:1020px){
+ .nav ul{display:none}.menu{display:inline-flex}
+ .nav.is-open ul{display:flex;flex-direction:column;position:absolute;left:0;right:0;top:64px;background:var(--bg);border-bottom:1px solid var(--rule);padding:10px max(5vw,18px) 16px}
+ .hero .wrap,.ov,.contact .wrap,.sec-head{grid-template-columns:minmax(0,1fr)}
+ .facts .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .fact:nth-child(3){padding-left:0;border-left:0}.fact:nth-child(n+3){border-top:1px solid var(--rule)}
+ .exp-row{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr)}.exp-row .val{grid-column:2}
+ .cases{grid-template-columns:repeat(2,minmax(0,1fr))}.case,.case.wide{grid-column:span 1}
+ .vals{grid-template-columns:repeat(2,minmax(0,1fr))}.v{padding:24px 22px 26px 0!important;border-left:0!important}.v:nth-child(2n){padding-left:22px!important;border-left:1px solid var(--rule)!important}
+ .tools{grid-template-columns:repeat(2,minmax(0,1fr))}.certs{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .steps{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-width:640px){
+ body{font-size:16px}
+ .nav .btn:not(.menu){display:none}
+ .facts .wrap{grid-template-columns:minmax(0,1fr)}.fact{padding:18px 0!important;border-left:0!important;border-top:1px solid var(--rule)}.fact:first-child{border-top:0}
+ .exp-row{grid-template-columns:minmax(0,1fr);gap:8px}.exp-row .val{grid-column:auto}
+ .job{grid-template-columns:minmax(0,1fr);gap:8px}.areas{grid-template-columns:minmax(0,1fr)}
+ .cases,.vals,.tools,.cols2,.mcal{grid-template-columns:minmax(0,1fr)}
+ .v{padding:22px 0!important;border-left:0!important}
+ .vids{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.vid h3{font-size:17px}.vid .mine{display:none}.vid .play span{display:none}
+ .certs,.steps{grid-template-columns:minmax(0,1fr)}
+ .res{grid-template-columns:minmax(0,1fr)}
+ .cs dl{grid-template-columns:minmax(0,1fr)}.cs dt{border-bottom:0;padding-bottom:0}
+ .own li{grid-template-columns:minmax(0,1fr);gap:2px}
+ .day{min-height:46px;padding:3px}.pill small{display:none}.pill{padding:2px 3px;font-size:11px}
+ .chan li{grid-template-columns:minmax(0,1fr) auto}.chan .k{grid-column:1/-1}
+ .bar{grid-template-columns:110px minmax(0,1fr) 36px}
+ .sheet{width:100%;margin:0;border-radius:0;max-height:100vh;height:100%}
+ table{font-size:13.5px}
+ .stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:2px 0;padding-inline-start:7.5em;text-align:start!important}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;color:var(--muted)}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<nav class="nav" id="nav" aria-label="Main">
+ <div class="wrap">
+  <a class="brand" href="#top">Mahak Jain</a>
+  <ul id="navlist">
+   <li><a href="#overview">Overview</a></li>
+   <li><a href="#experience">Experience</a></li>
+   <li><a href="#projects">Projects</a></li>
+   <li><a href="#showreel">Showreel</a></li>
+   <li><a href="#skills">Skills</a></li>
+   <li><a href="#resume">Resume</a></li>
+   <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a class="btn" href="assets/Mahak_Jain_Resume.pdf" target="_blank" rel="noopener" data-resume>Download resume</a>
+  <button class="btn ghost menu" id="menu" aria-expanded="false" aria-controls="navlist">Menu</button>
+ </div>
+</nav>
+
+<main id="top">
+<header class="hero">
+ <div class="wrap">
+  <div>
+   <div class="who">
+    <img src="assets/img/mahak-jain.jpg" alt="Portrait of Mahak Jain" width="76" height="76">
+    <div><b>Mahak Jain</b><span>Marketing, CRM and campaign execution</span></div>
+   </div>
+   <h1>I plan the campaign calendar, choose the audience, and track every send to the read receipt.</h1>
+   <p class="lede">At Phoenix Palladium Ahmedabad (The Phoenix Mills) I worked inside the marketing team on CRM, a 45-day shopping campaign, luxury and family events, and a full audit of the mall's website and app. Before that, I ran end-to-end hiring as an HR executive.</p>
+   <div class="ctas">
+    <a class="btn" href="#projects">Explore my work</a>
+    <a class="btn ghost" href="assets/Mahak_Jain_Resume.pdf" target="_blank" rel="noopener" data-resume>Download resume</a>
+    <a class="btn link" href="#contact">Contact me</a>
+   </div>
+   <p class="open"><strong>Open to:</strong> Marketing Executive, Brand Marketing, Founder's Office or CEO's Office, Marketing &amp; Business Operations, Growth and Business Development.</p>
+  </div>
+
+  <figure class="wall" aria-labelledby="wallcap">
+   <div class="wall-grid" id="wall"></div>
+   <figcaption class="wall-cap" id="wallcap">Six campaign films from the Phoenix Shopping League and The Drop. Tap any film to play it with sound, or <a href="#showreel">see my role in each</a>.</figcaption>
+  </figure>
+ </div>
+</header>
+
+<section class="facts" aria-label="Profile in 30 seconds">
+ <div class="wrap">
+  <div class="fact"><b>700K+</b><span>customer database segmented for CRM campaigns at Phoenix Palladium</span></div>
+  <div class="fact"><b>45 days</b><span>Phoenix Shopping League (EOSS '26), supported across WhatsApp, RCS, push and chatbot</span></div>
+  <div class="fact"><b>167</b><span>brand listings audited on the mall website, plus five NHANCE app features</span></div>
+  <div class="fact"><b>15%</b><span>shorter average hiring time across 3+ roles I recruited for end to end</span></div>
+ </div>
+</section>
+
+<section class="band" id="overview">
+ <div class="wrap ov">
+  <div class="body">
+   <h2 style="margin-bottom:26px">Professional overview</h2>
+   <p>I work where the marketing plan meets the day-to-day: deciding who hears from the brand, on which channel, on which date, and checking that the message actually arrived.</p>
+   <p>My most recent role was a three-month marketing internship at Phoenix Palladium Ahmedabad, a premium retail destination run by The Phoenix Mills. I worked on CRM communication through CleverTap, Klaviyo and DoveSoft, built the send calendars for the Phoenix Shopping League and the mall's family events, supported The Drop (an after-hours luxury shopping event), and audited the mall's website and NHANCE app for gaps in the customer journey.</p>
+   <p>Before marketing, I spent seven months as an HR executive at KOP Inc. (Hustler), running recruitment from sourcing to onboarding. That taught me how teams are built and how much a clear process saves everyone's time — which is most of what a founder's office does.</p>
+   <p>I'm completing a PGDM in Marketing and HR at Narayana Business School (2025–27).</p>
+  </div>
+  <aside class="side">
+   <section>
+    <h3>Industries</h3>
+    <ul><li>Premium retail and shopping centres</li><li>Recruitment and HR (KOP Inc.)</li><li>Consumer electronics activation (Samsung, volunteer)</li></ul>
+   </section>
+   <section>
+    <h3>Education</h3>
+    <ul class="edu">
+     <li>PGDM, Marketing &amp; HR — Narayana Business School<span>2025–27</span></li>
+     <li>BBA, Human Resources — Parul University<span>2021–24</span></li>
+    </ul>
+   </section>
+   <section>
+    <h3>Languages</h3>
+    <p style="margin:0">English, Hindi</p>
+   </section>
+  </aside>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0" aria-labelledby="exph">
+ <div class="wrap">
+  <div class="sec-head"><h2 id="exph">Areas of expertise</h2><p>Five capabilities, each backed by work on this page — and what each is worth to the business.</p></div>
+  <div class="exp-list" id="expertise"></div>
+ </div>
+</section>
+
+<section class="band alt" id="experience">
+ <div class="wrap">
+  <div class="sec-head"><h2>Professional experience</h2><p>What I was responsible for, not just where I sat.</p></div>
+  <div id="jobs"></div>
+ </div>
+</section>
+
+<section class="band" id="projects">
+ <div class="wrap">
+  <div class="sec-head"><h2>Selected work</h2><p>Each case study separates what I did on my own from what I did with the team. Open one for the full brief, approach and deliverables.</p></div>
+  <div class="legend" aria-label="Contribution key">
+   <span class="tag t-ind">Independently executed</span>
+   <span class="tag t-team">Executed with the team</span>
+   <span class="tag t-coord">Coordinated</span>
+   <span class="tag t-sup">Contributed to</span>
+  </div>
+  <div class="cases" id="cases"></div>
+ </div>
+</section>
+
+<section class="band reel" id="showreel">
+ <div class="wrap">
+  <div class="sec-head"><h2 style="color:#fff">Campaign showreel</h2><p>Six films from the Phoenix Shopping League and The Drop. Tap to play with sound; nothing plays on its own.</p></div>
+  <div class="vids" id="vids"></div>
+  <p class="note">These films were produced by Phoenix Palladium Ahmedabad's marketing team and its creative partners. The people on camera are influencers, models and guests. They're shown here as work samples from campaigns I worked on, with my part in each stated plainly.</p>
+ </div>
+</section>
+
+<section class="band" id="value">
+ <div class="wrap">
+  <div class="sec-head"><h2>Why a founder would hire me</h2><p>Six things I bring to a team, each tied to something I have already done.</p></div>
+  <div class="vals" id="vals"></div>
+ </div>
+</section>
+
+<section class="band alt" id="skills">
+ <div class="wrap">
+  <div class="sec-head"><h2>Tools and capabilities</h2><p>The platforms I have used on live work, grouped by the job they do.</p></div>
+  <div class="tools" id="tools"></div>
+  <h3 style="margin-top:44px;font-size:22px">Certifications</h3>
+  <div class="certs" id="certs"></div>
+ </div>
+</section>
+
+<section class="band" id="approach">
+ <div class="wrap">
+  <div class="sec-head"><h2>How I work</h2><p>The same five steps whether it's a 45-day campaign or a one-day event.</p></div>
+  <ol class="steps">
+   <li><b>Start from the business goal</b><span>Footfall, sign-ups or sales. The goal decides the channel, not the other way round.</span></li>
+   <li><b>Choose the audience first</b><span>Segment before writing a word, and size each send to the segment.</span></li>
+   <li><b>Put it on a calendar</b><span>Date, segment, time slot, volume and objective, on one page leadership can read.</span></li>
+   <li><b>Coordinate the people</b><span>Influencers, shoot teams, brands and on-ground staff, briefed and on time.</span></li>
+   <li><b>Track and report</b><span>Attempted, delivered, read — and what to change in the next send.</span></li>
+  </ol>
+ </div>
+</section>
+
+<section class="band" id="resume" style="padding-top:0">
+ <div class="wrap">
+  <div class="res">
+   <div><h2 style="font-size:clamp(26px,3vw,34px)">Resume</h2><p>Two pages: experience, projects, education and certifications. PDF, 0.7 MB.</p></div>
+   <a class="btn" href="assets/Mahak_Jain_Resume.pdf" target="_blank" rel="noopener" data-resume>Download resume (PDF)</a>
+  </div>
+ </div>
+</section>
+
+<section class="band contact" id="contact">
+ <div class="wrap">
+  <div>
+   <h2>Let's talk about the role.</h2>
+   <p class="lede">I'm open to marketing, brand and founder's office roles. I'd be glad to walk you through any campaign on this page — the calendars, the segments, and the decisions behind them.</p>
+   <div class="ctas" style="margin-top:28px">
+    <a class="btn" href="mailto:mahak888005@gmail.com?subject=Interview%20invitation">Email me</a>
+    <a class="btn ghost" href="assets/Mahak_Jain_Resume.pdf" target="_blank" rel="noopener" data-resume>Download resume</a>
+   </div>
+  </div>
+  <ul class="chan">
+   <li><span class="k">Email</span><a href="mailto:mahak888005@gmail.com">mahak888005@gmail.com</a><button class="copy" data-copy="mahak888005@gmail.com">Copy</button></li>
+   <li><span class="k">LinkedIn</span><a href="https://www.linkedin.com/in/mahak-jain-69aa52243/" target="_blank" rel="noopener">linkedin.com/in/mahak-jain-69aa52243</a><button class="copy" data-copy="https://www.linkedin.com/in/mahak-jain-69aa52243/">Copy</button></li>
+   <li><span class="k">Phone</span><a href="tel:+917489385158">+91 74893 85158</a><button class="copy" data-copy="+91 7489385158">Copy</button></li>
+   <li><span class="k">Based in</span><span>Ahmedabad, India</span><span></span></li>
+  </ul>
+ </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Mahak Jain</span><span>Campaign films and brand marks © Phoenix Palladium Ahmedabad, shown as work samples.</span></div></footer>
+
+<dialog id="caseDlg" aria-labelledby="csTitle"><div class="sheet"><div class="sheet-head"><span id="csKicker">Case study</span><button class="x" data-close aria-label="Close case study">×</button></div><div class="cs" id="csBody"></div></div></dialog>
+<dialog id="vidDlg" class="vplayer" aria-labelledby="vTitle"><div class="sheet"><div class="sheet-head"><div><b id="vTitle" style="font-family:var(--serif);font-size:18px"></b><br><span id="vSub"></span></div><button class="x" data-close aria-label="Close video">×</button></div><video id="vEl" controls playsinline preload="none"></video></div></dialog>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=n=>n>=1000?(n/1000)+'k':String(n);
+const tagCls={ind:'t-ind',team:'t-team',coord:'t-coord',sup:'t-sup'};
+const tagName={ind:'Independently executed',team:'Executed with the team',coord:'Coordinated',sup:'Contributed to'};
+
+/* ---- Data from Mahak's WhatsApp marketing calendar, June 2026 ---- */
+const PSL=[
+ {d:8,c:'psl',seg:'CTA',t:'10:00 AM',v:15000},
+ {d:9,c:'ww',seg:"Women's Wednesday database",sh:'WW list',t:'10:00 AM & 5:00 PM',v:250},
+ {d:10,c:'ww',seg:'NHANCE',t:'5:00 PM',v:250},
+ {d:12,c:'psl',seg:'ADSR',t:'11:00 AM',v:5000},
+ {d:16,c:'psl',seg:'Valet parking',sh:'Valet',t:'11:00 AM',v:5000},
+ {d:17,c:'ww',seg:'PGC',t:'5:00 PM',v:250},
+ {d:19,c:'psl',seg:'ADSR',t:'11:00 AM',v:5000},
+ {d:20,c:'psl',seg:'Phoenix Assist',sh:'Assist',t:'10:00 AM',v:20000},
+ {d:22,c:'psl',seg:'CTA',t:'10:00 AM & 4:00 PM',v:20000},
+ {d:24,c:'ww',seg:'Valet parking',sh:'Valet',t:'11:00 AM & 6:00 PM',v:250},
+ {d:26,c:'psl',seg:'ADSR',t:'10:00 AM & 6:00 PM',v:15000},
+ {d:28,c:'psl',seg:'CTA',t:'10:00 AM & 4:00 PM',v:20000},
+ {d:30,c:'psl',seg:'Valet parking',sh:'Valet',t:'10:00 AM',v:10000}];
+const JOURNEY=[
+ ['8 June','Build curiosity','Something BIG is arriving at Phoenix Palladium Ahmedabad. Shopping will soon become a game. Stay tuned.'],
+ ['12 June','Introduce the sale and the league','The End of Season Sale is almost here. But this time, shopping doesn’t just get you discounts — it could win you rewards too.'],
+ ['16 June','Create anticipation','Ready to play? Ready to shop? The Phoenix Shopping League begins soon.'],
+ ['20 June','Launch day','Phoenix Shopping League is LIVE! Shop, play, earn points and unlock exciting rewards.',1],
+ ['22 June','Explain how it works','Shop. Register. Play. Win. Every eligible bill gets you a chance to enter the league.'],
+ ['26 June','Highlight the rewards','Thousands are already playing. Shop now and stand a chance to win premium vouchers, hampers and exclusive gifts.'],
+ ['30 June','Weekend push','Your next shopping bill could unlock exciting rewards. Visit this weekend and join the league.']];
+
+/* ---- Data from Mahak's event campaign calendar, May–June 2026 (250 messages per send) ---- */
+const EV={K:'Kung Fu Panda',O:'Origami Wonders',H:'Holiday Land'};
+const SG={R:'Retailers campaign',F:'F&B',P:'Phoenix Assist',N:'NHANCE',C:'CTA',V:'Valet'};
+const MAY='KR OF HP KN OC HV KR HP OF KN OC KN KR OF KR KN OC OF KR OF'.split(' '); // 12–31 May
+const JUN='OC KN OC OF KR OF OP KN OC OP KR OF OP KN OC KR KR OF OP KN OC KN KR OF KR KN KR KN KR KN'.split(' '); // 1–30 June
+const EVC={K:'#3B5A85',O:'#1A8BD6',H:'#9DB7CF'};
+
+/* ---- PSL month calendar (used in the case study) ---- */
+function pslCal(){
+ let h=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].map(x=>`<div class="dow">${x}</div>`).join('');
+ h+='<div class="day blank"></div>'; // June 2026 starts on Monday
+ let n=0;
+ for(let d=1;d<=30;d++){const s=PSL.find(x=>x.d===d);
+  h+=`<div class="day"><i>${d}</i>${s?`<span class="pill ${s.c}" style="--n:${n++}" title="${esc(s.seg)}, ${esc(s.t)}">${fmt(s.v)}<small>${esc(s.sh||s.seg)}</small></span>`:''}</div>`;}
+ h+='<div class="day blank"></div>'.repeat(4);
+ return `<div class="cal"><div class="cal-top"><b>Phoenix Shopping League, June 2026</b><span>From my WhatsApp calendar</span></div><div class="grid7" role="img" aria-label="Calendar of 13 scheduled WhatsApp sends in June 2026, 250 to 20,000 messages each">${h}</div><div class="cal-foot"><span class="key" style="--k:light-dark(#14213A,#2B4A78)">Phoenix Shopping League</span><span class="key ww" style="--k:var(--wash)">Women's Wednesday</span><span class="ticks"><svg width="20" height="12" viewBox="0 0 20 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 6.5l3.5 3.5L11 2"/><path d="M8.5 10L15 3.5M15 3.5L19 0"/></svg>Attempted, delivered, read</span></div></div>`;}
+
+/* ---- Expertise ---- */
+const EXP=[
+ ['CRM and lifecycle communication','Planned and sent WhatsApp, RCS, push and chatbot communication through CleverTap, Klaviyo and DoveSoft, working from a 700K+ customer database split into brand-level segments.','The right message reaches the right segment, so the mall spends its send budget on people likely to visit.'],
+ ['Campaign planning and calendars','Built month-long send calendars that fix the date, segment, time slot, volume and objective of every message.','Leadership sees the whole campaign on one page, and execution stops depending on memory.'],
+ ['Event and experiential marketing','Supported The Drop, Origami Wonders (about 100–120 children), the Phoenix Shopping League launch and a Samsung in-store activation.','Online communication is tied to on-ground moments that bring people through the door.'],
+ ['Digital experience auditing','Audited 167 brand listings on the mall website and five features of the NHANCE app, and logged missing information and broken journeys.','Gaps are caught before customers hit them, protecting conversions the campaigns paid for.'],
+ ['People and process coordination','Ran recruitment end to end for 3+ roles, coordinated influencers’ content requirements, and led a five-person team to deliver a student event.','A founder can hand over a moving part and trust it to be coordinated and closed out.']];
+$('#expertise').innerHTML=EXP.map(e=>`<div class="exp-row"><h3>${e[0]}</h3><p>${e[1]}</p><p class="val">${e[2]}</p></div>`).join('');
+
+/* ---- Experience ---- */
+const JOBS=[
+ {org:'Phoenix Palladium Ahmedabad',sub:'The Phoenix Mills Ltd. — premium retail',role:'Marketing Intern',when:'May – July 2026',len:'3 months',areas:[
+  ['CRM and customer communication','Segmented a 700K+ customer database for brand-level communication; ran WhatsApp, RCS and push campaigns on CleverTap, Klaviyo and DoveSoft; tracked attempted, delivered and read counts.'],
+  ['Campaign planning','Worked on the 45-day Phoenix Shopping League (EOSS ’26): communication across WhatsApp, RCS, push and chatbot, launch messaging, photoshoot and testimonial support.'],
+  ['Events and experiential','Supported The Drop, an after-hours luxury shopping event, and Origami Wonders, a Japanese-themed children’s activity for about 100–120 participants.'],
+  ['Digital audit','Audited 167 brand listings on the website and the NHANCE app (Wayfinder, Gift Cards, Shop & Drop, Shop & Win, Parking) and logged gaps.'],
+  ['Influencer and content','Coordinated influencers’ content requirements so their content matched the campaign; supported shoots and customer testimonials.'],
+  ['ATL, BTL and integrated','Supported digital promotions, mall activations and experiential events, seeing how online and offline channels together drive footfall.']]},
+ {org:'KOP Inc. (Hustler)',sub:'Recruitment and HR',role:'HR Executive (internship)',when:'Aug 2024 – Feb 2025',len:'7 months',areas:[
+  ['End-to-end recruitment','Ran hiring for 3+ roles from sourcing and screening through interviews, offers and onboarding, using ATS tools.'],
+  ['Process improvement','Cut average hiring time by 15% while keeping the candidate experience positive and onboarding smoother.']]},
+ {org:'Samsung Electronics',sub:'Consumer electronics — promotional event',role:'Team member (volunteer)',when:'Dec 2024',len:'1 day',areas:[
+  ['On-ground engagement','Engaged 50+ customers at a one-day promotional event, supporting product demos and on-ground coordination.'],
+  ['Lead capture','Helped drive sign-ups by assisting visitors, contributing to lead capture and brand visibility.']]}];
+$('#jobs').innerHTML=JOBS.map(j=>`<article class="job"><div class="when"><b>${j.when}</b>${j.len}</div><div><h3>${j.org}</h3><p class="role">${j.role}, ${j.sub}</p><div class="areas">${j.areas.map(a=>`<div><h4>${a[0]}</h4><p>${a[1]}</p></div>`).join('')}</div></div></article>`).join('');
+
+/* ---- Videos ---- */
+const VIDS={
+ 'psl-campaign-film':{t:'Shop the coveted rewards',ev:'Phoenix Shopping League',dur:'0:17',mine:'Supported the campaign photoshoot and the launch communication this film sat inside.'},
+ 'psl-shoot-launch':{t:'From green screen to launch day',ev:'Phoenix Shopping League',dur:'0:24',mine:'Supported shoot coordination and on-ground launch activities.'},
+ 'drop-walkthrough':{t:'The Drop, walked through',ev:'The Drop by Palladium',dur:'0:56',mine:'Coordinated the influencer’s content requirements so the reel matched the campaign.'},
+ 'drop-voxpop':{t:'Shoppers on the night',ev:'The Drop by Palladium',dur:'1:15',mine:'Coordinated influencer content requirements for event-night coverage.'},
+ 'drop-guest-reactions':{t:'Guests finish the sentence',ev:'The Drop by Palladium',dur:'0:21',mine:'Supported capture of guest testimonials during the event.'},
+ 'drop-last-chance':{t:'Your last chance to shop',ev:'The Drop by Palladium',dur:'0:21',mine:'Final-push content, paired with the WhatsApp and push sends I scheduled.'}};
+const playSvg='<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#fff"/><path d="M10 8l6 4-6 4z" fill="#14213A"/></svg>';
+$('#vids').innerHTML=Object.entries(VIDS).map(([k,v])=>`<button class="vid" data-vid="${k}" aria-label="Play ${esc(v.t)}, ${v.dur}"><div class="pv"><img src="assets/img/${k}.jpg" alt="" width="540" height="960"><span class="play">${playSvg}<span>Play ${v.dur}</span></span></div><h3>${esc(v.t)}</h3><div class="ev">${esc(v.ev)}</div><p class="mine"><b>My part:</b> ${esc(v.mine)}</p></button>`).join('');
+const WALL=['drop-walkthrough','psl-campaign-film','drop-guest-reactions','psl-shoot-launch','drop-voxpop','drop-last-chance'];
+$('#wall').innerHTML=WALL.map((k,i)=>{const v=VIDS[k];return `<button class="tile" style="--n:${i}" data-vid="${k}" aria-label="Play ${esc(v.t)}, ${v.dur}"><img src="assets/img/${k}.jpg" alt="" width="540" height="960"><video muted loop playsinline preload="none" data-src="assets/video/${k}.mp4"></video><span class="tm">${v.dur}</span><svg class="pl" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#fff"/><path d="M10 8l6 4-6 4z" fill="#14213A"/></svg><span class="cap"><b>${esc(v.t)}</b><small>${esc(v.ev)}</small></span></button>`;}).join('');
+const calm=matchMedia('(prefers-reduced-motion: reduce)');
+document.querySelectorAll('.tile').forEach(t=>{const v=t.querySelector('video');
+ t.addEventListener('pointerenter',e=>{if(e.pointerType!=='mouse'||calm.matches)return;if(!v.src)v.src=v.dataset.src;v.play().then(()=>t.classList.add('live')).catch(()=>{});});
+ t.addEventListener('pointerleave',()=>{v.pause();t.classList.remove('live');});});
+const inlineVid=k=>`<figure><video controls playsinline preload="none" poster="assets/img/${k}.jpg" src="assets/video/${k}.mp4"></video><figcaption><b>${esc(VIDS[k].t)}</b> (${VIDS[k].dur}). ${esc(VIDS[k].mine)}</figcaption></figure>`;
+
+/* ---- Case-study visuals ---- */
+function pslSchedule(){
+ const tot=PSL.filter(s=>s.c==='psl').reduce((a,s)=>a+s.v,0);
+ return `<p>${PSL.length} scheduled sends across ${new Set(PSL.map(s=>s.seg.replace(' parking',''))).size} audience segments. League sends total ${tot.toLocaleString('en-IN')} planned messages; Women's Wednesday sends were kept to 250 each.</p>
+ <div class="scroll"><table class="stack"><thead><tr><th>Date</th><th>Campaign</th><th>Audience</th><th>Time slot</th><th class="n">Planned volume</th></tr></thead><tbody>${PSL.map(s=>`<tr><td>${s.d} June</td><td>${s.c==='psl'?'Phoenix Shopping League':"Women's Wednesday"}</td><td>${esc(s.seg)}</td><td>${s.t}</td><td class="n">${s.v.toLocaleString('en-IN')}</td></tr>`).join('')}</tbody></table></div>`;}
+function journey(){return `<ol class="journey">${JOURNEY.map(j=>`<li class="${j[3]?'launch':''}"><b>${j[0]} — ${j[1]}</b><em>“${esc(j[2])}”</em></li>`).join('')}</ol>`;}
+function evCal(){
+ const month=(name,start,first,arr)=>{let h=['S','M','T','W','T','F','S'].map(x=>`<div class="dow">${x}</div>`).join('');
+  const days=name==='May 2026'?31:30;for(let i=0;i<first;i++)h+='<div class="day blank"></div>';
+  for(let d=1;d<=days;d++){const c=arr[d-start];h+=`<div class="day"><i>${d}</i>${c?`<span class="dot" style="--c:${EVC[c[0]]}" title="${EV[c[0]]}, ${SG[c[1]]}"></span>`:''}</div>`;}
+  return `<div><b style="font-family:var(--serif);font-size:18px">${name}</b><div class="grid7" style="margin-top:8px">${h}</div></div>`;};
+ const all=MAY.concat(JUN),cnt=(i,m)=>{const o={};all.forEach(c=>o[c[i]]=(o[c[i]]||0)+1);return Object.entries(o).sort((a,b)=>b[1]-a[1]).map(([k,v])=>[m[k],v,k]);};
+ const ev=cnt(0,EV),sg=cnt(1,SG),mx=Math.max(...ev.map(x=>x[1]));
+ const bars=(rows,col)=>`<div class="bars">${rows.map(r=>`<div class="bar"><span>${esc(r[0])}</span><i style="width:${r[1]/mx*100}%;--c:${col(r[2])}"></i><span>${r[1]}</span></div>`).join('')}</div>`;
+ return `<p>${all.length} daily sends from 12 May to 30 June, ${(all.length*250).toLocaleString('en-IN')} planned messages, rotating three events across six audience segments.</p>
+ <div class="mcal">${month('May 2026',12,5,MAY)}${month('June 2026',1,1,JUN)}</div>
+ <div class="cal-foot" style="margin-bottom:22px">${Object.entries(EVC).map(([k,c])=>`<span class="key" style="--k:${c}">${EV[k]}</span>`).join('')}</div>
+ <div class="cols2"><div><h4 style="margin:0 0 10px">Sends by event</h4>${bars(ev,k=>EVC[k])}</div><div><h4 style="margin:0 0 10px">Sends by audience</h4>${bars(sg,()=>'var(--muted)')}</div></div>`;}
+
+/* ---- Case studies ---- */
+const CASES=[
+ {id:'psl',wide:1,org:'Phoenix Palladium Ahmedabad, 2026',title:'Phoenix Shopping League: a 45‑day sale turned into a game',sum:'End of Season Sale 2026, rebuilt as a shopping league with points and a rewards vault. I built the June WhatsApp plan and supported the launch.',media:['psl-campaign-film','psl-shoot-launch'],
+  own:[['ind','The June WhatsApp send calendar and the seven-step teaser-to-launch message sequence'],['team','Campaign communication across WhatsApp, RCS, push notifications and chatbot'],['sup','Promotional content, the photoshoot and customer testimonials']],
+  dl:[['Context','The End of Season Sale is a fixed annual moment for a premium mall. Discounts alone don’t give shoppers a reason to choose this mall over the next.'],
+   ['Objective','Build curiosity before the sale, then convert it into visits and eligible bills over 45 days. Shoppers spending ₹15,000 unlocked the rewards vault, with daily, weekly, monthly and mega winners.'],
+   ['Challenge','Different customer groups needed different volumes and timing, and the teaser had to build up to a fixed launch date without giving the mechanic away too early.'],
+   ['Approach','Sequence the message (curiosity, concept, anticipation, launch, mechanics, rewards, weekend push), then map each send to a segment, a time slot and a volume.'],
+   ['Execution','Scheduled sends from 250 to 20,000 messages per segment, with morning and evening slots for the largest groups, and monitored attempted, delivered and read counts.'],
+   ['Tools','WhatsApp Business campaigns, RCS, push notifications and chatbot via CleverTap, Klaviyo and DoveSoft; Excel for the calendar and tracker.'],
+   ['Deliverables','June send calendar, message sequence, campaign tracker, and launch support on the ground.'],
+   ['Measurement','Every send tracked on attempted, delivered and read counts in the campaign tracker.']],
+  extra:()=>`<h3>June send calendar</h3>${pslCal()}<h3>Message sequence, 8 to 30 June</h3>${journey()}<h3>Send schedule</h3>${pslSchedule()}<h3>Campaign films</h3><div class="inline-vids">${inlineVid('psl-campaign-film')}${inlineVid('psl-shoot-launch')}</div>`},
+ {id:'drop',wide:1,org:'Phoenix Palladium Ahmedabad, 2026',title:'The Drop: an after-hours luxury shopping night',sum:'An exclusive after-hours luxury shopping event. I planned the communication calendar and coordinated what influencers needed to create.',media:['drop-walkthrough','drop-voxpop','drop-last-chance'],
+  own:[['ind','The communication calendar, including WhatsApp blasts and push notifications'],['coord','Influencers’ content requirements, so their content matched the campaign'],['sup','Event coordination, guest communication and promotional activity']],
+  dl:[['Context','A premium mall competing for high-spending shoppers needs moments that feel exclusive, not just another sale.'],
+   ['Objective','Build awareness and attendance for one after-hours night, and make it feel worth turning up for.'],
+   ['My role','Plan when each audience heard about the event, through which channel, and make sure influencer content arrived on brief.'],
+   ['Approach','Use influencer reels and guest reactions for reach and proof, and CRM sends for direct invitations and last-chance reminders.'],
+   ['Execution','Scheduled WhatsApp and push sends ahead of and during the event; briefed influencers on content requirements; supported on-ground guest coordination.'],
+   ['Deliverables','Communication calendar, influencer content briefs, event-night coordination.']],
+  extra:()=>`<h3>Event films</h3><div class="inline-vids">${inlineVid('drop-walkthrough')}${inlineVid('drop-voxpop')}${inlineVid('drop-guest-reactions')}${inlineVid('drop-last-chance')}</div>`},
+ {id:'events',org:'Phoenix Palladium Ahmedabad, May–June 2026',title:'Family events: 50 days of segmented sends',sum:'One calendar rotating Origami Wonders, Kung Fu Panda and Holiday Land across six audiences.',glyph:'cal',
+  own:[['ind','The May–June event communication calendar'],['sup','Planning and coordination of Origami Wonders, a Japanese-themed children’s activity for about 100–120 participants']],
+  dl:[['Context','Three family events ran at the mall over the same weeks, competing for the same customers’ attention.'],
+   ['Objective','Keep every event visible without sending the same audience the same message twice in a row.'],
+   ['Approach','A daily rotation: each day one event, one segment, a fixed 250-message send, so no segment is flooded.'],
+   ['Execution','Built and maintained the calendar from 12 May to 30 June; supported Origami Wonders on the ground, including guest coordination.'],
+   ['Tools','Excel calendar; WhatsApp campaigns via the CRM stack.'],
+   ['Deliverables','A two-month calendar of 50 sends, with event, audience and volume for each day.']],
+  extra:()=>`<h3>The calendar</h3>${evCal()}`},
+ {id:'crm',org:'Phoenix Palladium Ahmedabad, 2026',title:'CRM: segmenting a 700K+ customer base',sum:'Brand-level segments, multi-channel sends, and delivery tracking for every campaign.',glyph:'crm',
+  own:[['team','Customer segmentation and campaign execution on CleverTap, Klaviyo and DoveSoft'],['team','Campaign calendars, communication schedules and performance trackers']],
+  dl:[['Context','A mall with hundreds of brands holds a large, mixed customer database. One message to everyone wastes budget and attention.'],
+   ['Objective','Reach each customer group with communication relevant to the brands and events they care about.'],
+   ['Approach','Segment by brand and behaviour, then pick the channel per segment: WhatsApp, RCS, app push or chatbot.'],
+   ['Execution','Segmented the 700K+ database for brand-level communication, scheduled sends, and monitored attempted, delivered and read counts.'],
+   ['Tools','CleverTap, Klaviyo, DoveSoft, WhatsApp, RCS, push notifications, NHANCE app.'],
+   ['Deliverables','Segment lists, communication schedules and performance trackers.']]},
+ {id:'audit',org:'Phoenix Palladium Ahmedabad, 2026',title:'Website and app audit: 167 listings, five features',sum:'A line-by-line check of the digital customer journey, with every gap logged.',glyph:'audit',
+  own:[['ind','The website audit of about 167 brand listings and the NHANCE app audit']],
+  dl:[['Context','Campaigns send customers to the website and app. If a brand page is wrong or a feature is broken, the campaign’s money is wasted at the last step.'],
+   ['Objective','Find missing information and broken journeys before customers do.'],
+   ['Execution','Reviewed brand information, page content and the overall digital experience across about 167 listings. Tested five NHANCE app features: Wayfinder, Gift Cards, Shop & Drop, Shop & Win and Parking.'],
+   ['Deliverables','A log of missing information and functional gaps, for the team to fix.']]},
+ {id:'micro',wide:1,org:'Narayana Business School, August 2026',title:'Micro-event for 40–60 students, led end to end',sum:'Four interactive games, a five-person team, and last-minute problems solved on the day.',glyph:'micro',
+  own:[['ind','Planning and running the event'],['coord','A five-member team across game design, resources and on-ground operations']],
+  dl:[['Objective','Deliver a POM micro-event that got students working as teams.'],
+   ['Execution','Designed 4+ interactive games, split responsibilities across a five-member team, and ran the day under a tight timeline.'],
+   ['Challenge','Operational issues surfaced at the last minute; I resolved them and kept the event on schedule.'],
+   ['Outcome','Delivered on schedule for about 40–60 students and met participation goals.']]},
+ {id:'nen',wide:1,org:'National Entrepreneurship Network, January 2024',title:'Car-wash startup model from local research',sum:'Three service tiers and pricing built from 20+ customer conversations.',glyph:'nen',
+  own:[],
+  dl:[['Objective','Design a viable local service business.'],
+   ['Approach','Spoke with 20+ potential customers to understand needs, then shaped the service and positioning around them.'],
+   ['Deliverables','A business model with three service tiers and pricing based on local market research.']]}];
+
+const glyph=g=>{
+ if(g==='cal')return `<div class="glyph"><div class="g">${MAY.concat(JUN).map(c=>`<i style="--c:${EVC[c[0]]}"></i>`).join('')}</div></div>`;
+ if(g==='crm')return `<div class="glyph"><div class="big">700K+<small>customers, segmented by brand</small></div></div>`;
+ if(g==='audit')return `<div class="glyph"><div class="big">167<small>brand listings checked, plus 5 app features</small></div></div>`;
+ if(g==='micro')return `<div class="glyph"><div class="big">5<small>person team, 4+ games, one day</small></div></div>`;
+ return `<div class="glyph"><div class="big">20+<small>customer conversations, 3 service tiers</small></div></div>`;};
+const tags=o=>o.length?[...new Set(o.map(x=>x[0]))].map(t=>`<span class="tag ${tagCls[t]}">${tagName[t]}</span>`).join(''):'<span class="tag t-sup" style="--c:#C9A96E">Academic project</span>';
+$('#cases').innerHTML=CASES.map(c=>`<article class="case ${c.wide?'wide':''}">${c.media?`<div class="media">${c.media.map(m=>`<img src="assets/img/${m}.jpg" alt="">`).join('')}</div>`:glyph(c.glyph)}<div class="in"><div class="org">${c.org}</div><h3>${c.title}</h3><p>${c.sum}</p><div class="tags">${tags(c.own)}</div><button class="btn ghost" data-case="${c.id}">Read case study</button></div></article>`).join('');
+
+/* ---- Value ---- */
+const chk='<svg viewBox="0 0 20 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 6.5l3.5 3.5L11 2"/><path d="M8.5 10L15 3.5M15 3.5L19 0"/></svg>';
+const VALS=[
+ ['I turn a brief into a dated plan','Give me a campaign goal and I’ll return a calendar: what goes out, to whom, when, and how many.','Phoenix Shopping League June calendar; 50-day family events calendar'],
+ ['I think in audiences, not blasts','I size and time each send to the segment, from 250 messages to 20,000.','Seven segments in one month; a 700K+ database segmented by brand'],
+ ['I connect messages to footfall','My CRM work sat alongside events, shoots and activations, so I plan both sides together.','The Drop, Origami Wonders, the league launch, Samsung activation'],
+ ['I find problems before customers do','I check the journey end to end and write down what is missing or broken.','167 website listings and five NHANCE app features audited'],
+ ['I have hired and led people','I’ve run recruitment from sourcing to onboarding, and led a team to a deadline.','3+ roles hired with 15% shorter hiring time; five-person event team'],
+ ['I report what actually happened','Every send I scheduled was tracked on attempted, delivered and read — not just “sent”.','Campaign performance trackers at Phoenix Palladium']];
+$('#vals').innerHTML=VALS.map(v=>`<div class="v"><h3>${v[0]}</h3><p>${v[1]}</p><div class="proof">${chk}<span>${v[2]}</span></div></div>`).join('');
+
+/* ---- Tools ---- */
+const TOOLS=[
+ ['CRM and messaging',[['CleverTap','Segments, push and campaign sends'],['Klaviyo','Campaign communication'],['DoveSoft','WhatsApp and RCS messaging'],['WhatsApp, RCS, push, chatbot','Channel execution']]],
+ ['Analysis and reporting',[['Power BI','Dashboards and reporting'],['Microsoft Excel','Calendars, trackers, schedules'],['Microsoft Office','Decks and documents']]],
+ ['Retail digital',[['NHANCE app','Feature audit and push campaigns'],['Mall website','Audit of 167 brand listings']]],
+ ['People and AI',[['ATS tools','End-to-end recruitment'],['Generative AI tools','Prompting, workflow automation, content drafts']]]];
+$('#tools').innerHTML=TOOLS.map(t=>`<div class="tool"><h3>${t[0]}</h3><ul>${t[1].map(i=>`<li>${i[0]}<span>${i[1]}</span></li>`).join('')}</ul></div>`).join('');
+const CERTS=[['Fundamentals of Digital Marketing','Google Skillshop'],['Generative AI Mastermind','Outskill'],['Effective Communication','Great Learning'],['Effective Presentations','HP LIFE'],['National Financial Literacy','NISM']];
+$('#certs').innerHTML=CERTS.map(c=>`<div class="cert">${c[0]}<span>${c[1]}</span></div>`).join('');
+
+/* ---- Dialogs ---- */
+const caseDlg=$('#caseDlg'),vidDlg=$('#vidDlg'),vEl=$('#vEl');
+function openCase(id){const c=CASES.find(x=>x.id===id);if(!c)return;
+ $('#csKicker').textContent=c.org;
+ $('#csBody').innerHTML=`<h2 id="csTitle">${c.title}</h2><p class="lede">${c.sum}</p>${c.own.length?`<h3 style="margin-top:22px">My contribution</h3><ul class="own">${c.own.map(o=>`<li><span class="tag ${tagCls[o[0]]}">${tagName[o[0]]}</span><span>${o[1]}</span></li>`).join('')}</ul>`:''}<h3>The brief and the work</h3><dl>${c.dl.map(d=>`<dt>${d[0]}</dt><dd>${d[1]}</dd>`).join('')}</dl>${c.extra?c.extra():''}`;
+ caseDlg.showModal();caseDlg.querySelector('.sheet').scrollTop=0;}
+function openVid(k){document.querySelectorAll('.tile video').forEach(x=>x.pause());const v=VIDS[k];$('#vTitle').textContent=v.t;$('#vSub').textContent=v.ev+'. My part: '+v.mine;vEl.poster=`assets/img/${k}.jpg`;vEl.src=`assets/video/${k}.mp4`;vidDlg.showModal();vEl.play().catch(()=>{});}
+const stopAll=d=>d.querySelectorAll('video').forEach(v=>v.pause());
+[caseDlg,vidDlg].forEach(d=>{d.addEventListener('click',e=>{if(e.target===d||e.target.closest('[data-close]'))d.close();});d.addEventListener('close',()=>stopAll(d));});
+document.addEventListener('click',e=>{const c=e.target.closest('[data-case]');if(c)openCase(c.dataset.case);const v=e.target.closest('[data-vid]');if(v)openVid(v.dataset.vid);});
+
+/* ---- Nav ---- */
+const nav=$('#nav'),menu=$('#menu');
+menu.addEventListener('click',()=>{const o=nav.classList.toggle('is-open');menu.setAttribute('aria-expanded',o);});
+nav.querySelectorAll('ul a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('is-open');menu.setAttribute('aria-expanded','false');}));
+const links=[...nav.querySelectorAll('ul a')];
+const navIO=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+en.target.id));}),{rootMargin:'-45% 0px -50% 0px'});
+['overview','experience','projects','showreel','skills','resume','contact'].forEach(id=>navIO.observe(document.getElementById(id)));
+
+/* ---- Toast, copy, resume download ---- */
+const toast=m=>{const t=$('#toast');t.textContent=m;t.style.display='block';clearTimeout(t._h);t._h=setTimeout(()=>t.style.display='none',3200);};
+document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',()=>{navigator.clipboard.writeText(b.dataset.copy).then(()=>toast('Copied: '+b.dataset.copy)).catch(()=>toast(b.dataset.copy));}));
+let dl=null;
+try{window.claude&&window.claude.use&&window.claude.use('downloads').then(x=>{dl=x;}).catch(()=>{});}catch(e){}
+document.querySelectorAll('[data-resume]').forEach(a=>a.addEventListener('click',e=>{
+ if(!dl)return; // normal hosting: the link opens the PDF
+ e.preventDefault();
+ fetch(a.getAttribute('href')).then(r=>r.blob()).then(b=>dl.save({filename:'Mahak_Jain_Resume.pdf',data:b})).then(()=>toast('Resume saved')).catch(err=>{if(!err||err.code!=='declined')toast('The resume could not be saved here. Email mahak888005@gmail.com for a copy.');});}));
+}
+</script>
+</body>
+</html>
